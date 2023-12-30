@@ -1,6 +1,6 @@
 Here you can find how you can use the tool and some advanced usages of it:
 
-* [Setting up the tool](https://github.com/adriangl/DissDlcToolkit/wiki/Setting-up-the-tool)
+* [Setting up the tool](wiki/Setting-up-the-tool)
 * [Generating character DLC files](https://github.com/adriangl/DissDlcToolkit/wiki/Generating-character-DLC-files)
 * [Generating character DLC Attachments](https://github.com/adriangl/DissDlcToolkit/wiki/Generating-DLC-Attachments)
 * [Generating BGM DLC files](https://github.com/adriangl/DissDlcToolkit/wiki/Generating-BGM-DLC-files)
